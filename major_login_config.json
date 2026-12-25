@@ -1,0 +1,12 @@
+{
+  "current_protocol": "OB56",
+  "current_url": "https://loginbp.ppmainecoonghj.com/MajorLogin",
+  "discovered_urls": [],
+  "working_configs": {
+    "OB56_IN_https://loginbp.ppmainecoonghj.com/MajorLogin": [
+      "OB56",
+      "https://loginbp.ppmainecoonghj.com/MajorLogin"
+    ]
+  },
+  "saved_at": "2026-12-24 12:06:08"
+}
