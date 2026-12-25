@@ -1,7 +1,7 @@
 {
   "client_id": "1585396246561038448",
   "client_secret": "2eIgH7V2NIgj6-wTxxvDx5gM0Y7FTl_C",
-  "redirect_uri": "https://gloryff.psmod.xyz//auth/discord/callback",
+  "redirect_uri": "https://ash.glory.psmod.xyz//auth/discord/callback",
   "guild_id": "1573612284306128917",
   "guild_ids": [
     "1573612284306128917",
